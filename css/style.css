@@ -1,0 +1,332 @@
+
+/* Common CSS start */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    
+    
+}
+
+
+ul,li{
+    list-style: none;
+    
+}
+a{
+    text-decoration: none;
+}
+.heading{
+    display: flex;
+}
+/* Common Css End */
+
+/* Nav ber start */
+nav{
+    background-color:#FAE3B6;
+    padding: 47px 60px;
+}
+
+nav .heading{
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+ul{
+    display: flex;
+    column-gap: 60px;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+    
+}
+
+
+nav .button a{
+    background-color: #FDBB57;
+    padding: 10px 30px;
+    border-radius: 10px;
+    color: black;
+    font-size: 25px;
+    display: inline-block;
+
+}
+
+
+
+/* nav ber end */
+
+
+
+/* Banner part start */
+.banner{
+    background-color: #FAE3B6;
+    padding-top: 117px;
+    padding-bottom: 185px;
+}
+.banner .heading{
+    align-items: center;
+    justify-content: center;
+}
+
+.banner .left h1{
+    font-size: 64px;
+    font-weight: 600;
+    color: black;
+    font-family: "Poppins",serif;
+    width: 480px;
+}
+.banner .left p{
+    font-size: 22px;
+    font-weight: 400;
+    color: black;
+    font-family: "Poppins",serif;
+    width: 440px;
+    padding-top: 38px;
+    padding-bottom: 76px;
+}
+.banner .left a{
+    background-color: black;
+    padding: 25px 91px;
+    font-size: 34px;
+    font-weight: 600;
+    font-family: "Poppins",serif;
+    color: white;
+    border-radius: 20px;
+    transition: .4s;
+    border: 1px solid transparent;
+
+}
+.banner .left a:hover{
+    background-color: #FAE3B6;
+    border-color: black;
+    color: black;
+}
+
+
+/* Banner part End */
+
+
+/* New collection section start */
+.part2{
+    background-color: white;
+    
+}
+
+.part2 h1{
+    font-family: "Frank Ruhl Libre", serif;
+    font-size: 64px;
+    font-weight: 700;
+    color: black;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.part2 .collection-img{
+    
+    display: flex;
+    column-gap: 70px;
+
+}
+.part2 .sweater{
+    padding: 10px;
+
+}
+
+.part2 .jeans{
+    
+    padding: 10px;
+
+}
+.part2 .baskets{
+    
+    padding: 10px;
+
+}
+
+/* new collection section endt */
+
+/* Fashion Part start */
+.Fashion .fashion-fun-fact{
+    position: relative;
+}
+.Fashion .box{
+    display: flex;
+    
+
+}
+.Fashion .left{
+    width: 50%;
+    padding-top: 188px;
+    padding-left: 50px;
+}
+.Fashion .right{
+    width: 50%;
+    
+    
+}
+.Fashion .right h2{
+    padding-left: 100px;
+    padding-bottom: 35px;
+    padding-top: 307px;
+    padding-right: 169px;
+    color: black;
+    font-family: "Frank Ruhl Libre", serif;
+    font-size: 58px;
+}
+.Fashion .right p{
+    padding-left: 100px;
+    color: black;
+    font-family: "Poppins",serif;
+    font-size: 24px;
+}
+.Fashion .fun-fact div{
+    border-right: 1px solid black;
+    padding-right: 25px;
+    opacity: 100%;
+}
+.Fashion .fun-fact div:last-child{
+    border-right: 0px;
+    padding-right: 0px;
+}
+.Fashion .fun-fact{
+    width: 790px;
+    padding: 70px 0px;
+    background-color: #FDBB57;
+    position: absolute;
+    right: 0px;
+    bottom: -200px;
+    z-index: -1;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.Fashion .fun-fact h2{
+    font-size: 64px;
+    color: black;
+    font-family: "Frank Ruhl Libre", serif;
+    
+}
+.Fashion .fun-fact p{
+    color: black;
+    font-family: "Poppins",serif;
+    font-size: 24px;
+}
+
+
+
+/* Fashion part end */
+/* Seller part start */
+.seller{
+    background-color: #CFA485;
+    height: 828px;
+    margin-top: 327px;
+
+}
+
+.seller .foter{
+    display: flex;
+
+}
+.seller .left{
+    width: 40%;
+    padding-left: 129px;
+    height: 601px;
+
+}
+.seller .left h2{
+
+font-family: "Frank Ruhl Libre", serif;
+font-size: 52px;
+color: white;
+font-weight: 700;
+padding-top: 40px;
+padding-right: 31px;
+
+}
+.seller .left p{
+    font-family: "Frank Ruhl Libre", serif;
+    font-size: 25px;
+    font-weight: 700;
+    padding-top: 40px;
+    padding-right: 31px;
+    padding-bottom: 43px;
+    color: white;
+}
+
+
+
+.seller a{
+    background-color: black;
+    padding: 25px 50px;
+    font-size: 34px;
+    font-weight: 600;
+    font-family: "Poppins",serif;
+    color: white;
+    border-radius: 10px;
+    transition: .4s;
+    border: 1px solid transparent;
+    display: inline-block;
+
+}
+.seller a:hover{
+    background-color: #FAE3B6;
+    border-color: black;
+    color: black;
+}
+.seller .right{
+    width: 60%;
+    display: flex;
+    padding-top: 51px;
+    
+}
+.seller .right .card1{
+    width: 366px;
+    background-color: white;
+    margin-right: 31px;
+}
+
+.seller .right .card1 .sub-card{
+    padding-top: 14px;
+    padding-left: 22px;
+    padding-bottom: 9px;
+}
+.seller .right .card1 ul{
+    column-gap: 7px;
+    color: #FFAF37;
+    padding-top: 11px;
+    
+}
+.seller .right .card1 h4{
+    font-family: "Poppins",serif;
+    font-size: 22px;
+    
+    
+}
+.seller .right .card1 .price{
+    display: flex;
+    column-gap: 31px;
+}
+.seller .price p{
+    
+    font-family: "Poppins",serif;
+    font-size: 24px;
+    color: #C4C4C4;
+}
+.seller .price span{
+    
+    font-family: "Poppins",serif;
+    font-size: 24px;
+    color: black;
+    
+    
+}
+
+/* seller part end */
